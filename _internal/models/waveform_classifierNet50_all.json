@@ -1,0 +1,10 @@
+{
+    "model_file": "waveform_classifierNet50_all.pt",
+    "architecture": "resnet50",
+    "description": "默认模型 - 用于识别斜线",
+    "class_names": [
+        "line",
+        "other_shapes"
+    ],
+    "onnx_file": "waveform_classifierNet50_all.onnx"
+}

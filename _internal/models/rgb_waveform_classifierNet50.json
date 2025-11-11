@@ -1,0 +1,10 @@
+{
+    "model_file": "rgb_waveform_classifierNet50.pt",
+    "architecture": "resnet50",
+    "description": "因为遇见了你我的生命才有了颜色",
+    "class_names": [
+        "line",
+        "other_shapes"
+    ],
+    "onnx_file": "rgb_waveform_classifierNet50.onnx"
+}

@@ -1,0 +1,10 @@
+{
+    "model_file": "waveform_classifierNet50_b.pt",
+    "architecture": "resnet50",
+    "description": "net50模型，准确率不高",
+    "class_names": [
+        "diagonal_line",
+        "other_shapes"
+    ],
+    "onnx_file": "waveform_classifierNet50_b.onnx"
+}

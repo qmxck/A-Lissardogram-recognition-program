@@ -1,0 +1,10 @@
+{
+    "model_file": "new_waveform_classifierNet50.pt",
+    "architecture": "resnet50",
+    "description": "new_net50模型",
+    "class_names": [
+        "line",
+        "other_shapes"
+    ],
+    "onnx_file": "new_waveform_classifierNet50.onnx"
+}

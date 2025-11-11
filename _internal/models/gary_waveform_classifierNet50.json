@@ -1,0 +1,10 @@
+{
+    "model_file": "gary_waveform_classifierNet50.pt",
+    "architecture": "resnet50",
+    "description": "材质缺失",
+    "class_names": [
+        "line",
+        "other_shapes"
+    ],
+    "onnx_file": "gary_waveform_classifierNet50.onnx"
+}
